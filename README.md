@@ -10,3 +10,4 @@ python ./scripts/train_model.py
 #2 Tes Model
 python main.py
 
+    

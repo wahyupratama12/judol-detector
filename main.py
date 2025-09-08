@@ -44,11 +44,11 @@ def predict_comment(comment):
     return predicted_label
 
 # --- [BAGIAN 4: ENDPOINT API] ---
-@app.route("/predict", methods=["GET"])
+@app.route("/predict", methods=["POST"])
 def home():
-    return "Server jalan bro! Gunakan endpoint /predict untuk POST teks."
+    return "Server jalan Gunakan endpoint /predict untuk POST teks."
 
-@app.route("/predict", methods=["get"])
+@app.route("/predict", methods=["POST"])
 def predict():
     data = request.get_json()
     if not data or "text" not in data:
